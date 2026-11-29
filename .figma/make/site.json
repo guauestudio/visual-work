@@ -1,0 +1,10 @@
+{
+  "description": "Explora el portfolio de una fotógrafa con proyectos comerciales, series personales y sesiones privadas, y descubre su biografía, prints y vías de contacto.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
